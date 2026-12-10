@@ -92,3 +92,6 @@ form button{margin-top:18px}
 .site-footer .copy{border-top:1px solid rgba(255,255,255,.2);margin-top:30px;padding-top:18px;font-size:14px;text-align:center}
 .whatsapp{position:fixed;bottom:22px;right:22px;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;font-size:28px;display:grid;place-items:center;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:90}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.division .sub-links{margin-bottom:16px;font-size:15px}
+.division .sub-links a{color:var(--gold);text-decoration:underline}

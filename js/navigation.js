@@ -2,7 +2,7 @@
 (function () {
   var pages = [
     ["index.html", "Home"],
-    ["modular-business.html", "Modular Business"],
+    ["modular-business.html", "Modular Business Department (MBIZ)"],
     ["modular-business.html#exportation", "Exportation"],
     ["diaspora-eye.html", "Diaspora Eye"],
     ["diaspora-eye.html#real-estate", "Real Estate"],
