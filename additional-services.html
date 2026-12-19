@@ -8,11 +8,87 @@
 <link rel="icon" href="images/logo.png">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/responsive.css">
+<style>
+html { scroll-behavior: smooth; }
+.print-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 24px; }
+.print-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,.08); transition: transform .25s, box-shadow .25s; }
+.print-card:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(0,0,0,.14); }
+.print-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: linear-gradient(135deg, #1f7a45, #0f4d2b); }
+.print-card-body { padding: 18px 20px 22px; border-top: 4px solid #1f7a45; }
+.print-card-body h3 { margin: 0 0 8px; }
+.print-card-body p { margin: 0; }
+.print-actions { margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap; }
+.item .more-link { display: inline-block; margin-top: 8px; font-weight: 600; }
+</style>
 </head>
 <body>
 <div id="site-header"></div>
 <main>
-<section class="page-hero"><div class="container"><h1>Additional Services</h1><p>The services our customers already know us for, still available.</p></div></section><section class="section"><div class="container"><div class="cols"><div class="item"><h3>Photography</h3><p>Passport photography, events, weddings, graduations and studio sessions.</p></div><div class="item"><h3>Printing</h3><p>ID cards, receipts, calendars, exercise books and document printing.</p></div><div class="item"><h3>Branding</h3><p>Business identity and promotional materials.</p></div><div class="item"><h3>Internet</h3><p>Internet access and online services.</p></div><div class="item"><h3>Programming</h3><p>Website and software development, programming and coding.</p></div><div class="item"><h3>Training</h3><p>Website development, graphic design, programming, game development, computer basics and entrepreneurship.</p></div><div class="item"><h3>Make-Up</h3><p>Professional make-up, wig installation, nails and pedicure.</p></div></div></div></section><section class="cta"><div class="container"><h2>Need one of these services?</h2><p>Call or message us to book or ask a question.</p><a class="btn" href="contact.html">Contact us</a></div></section>
+
+<section class="page-hero"><div class="container">
+<h1>Additional Services</h1>
+<p>The services our customers already know us for, still available.</p>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="cols">
+  <div class="item"><h3>Photography</h3><p>Passport photography, events, weddings, graduations and studio sessions.</p></div>
+  <div class="item"><h3>Printing</h3><p>ID cards, receipts, calendars, exercise books and document printing.</p><a class="more-link" href="#printing">See samples &rarr;</a></div>
+  <div class="item"><h3>Branding</h3><p>Business identity and promotional materials.</p></div>
+  <div class="item"><h3>Internet</h3><p>Internet access and online services.</p></div>
+  <div class="item"><h3>Programming</h3><p>Website and software development, programming and coding.</p></div>
+  <div class="item"><h3>Training</h3><p>Website development, graphic design, programming, game development, computer basics and entrepreneurship.</p></div>
+  <div class="item"><h3>Make-Up</h3><p>Professional make-up, wig installation, nails and pedicure.</p></div>
+</div>
+</div></section>
+
+<section class="section alt" id="printing"><div class="container">
+<h2>Printing</h2>
+<p>Professional printing for businesses, schools and individuals: sharp colours, clean finishing and reliable delivery.</p>
+
+<div class="print-grid">
+  <article class="print-card">
+    <img src="images/printing/id-cards.jpg" alt="Sample printed ID cards" loading="lazy">
+    <div class="print-card-body"><h3>ID Cards</h3><p>Staff, student and membership cards with photo, logo and barcode options.</p></div>
+  </article>
+  <article class="print-card">
+    <img src="images/printing/receipts.jpg" alt="Custom printed receipt books" loading="lazy">
+    <div class="print-card-body"><h3>Receipts</h3><p>Numbered, duplicate or triplicate receipt books carrying your business name and logo.</p></div>
+  </article>
+  <article class="print-card">
+    <img src="images/printing/calendars.jpg" alt="Branded wall and desk calendars" loading="lazy">
+    <div class="print-card-body"><h3>Calendars</h3><p>Wall and desk calendars, ideal as year-end gifts and brand promotion.</p></div>
+  </article>
+  <article class="print-card">
+    <img src="images/printing/exercise-books.jpg" alt="Printed school exercise books" loading="lazy">
+    <div class="print-card-body"><h3>Exercise Books</h3><p>Custom-cover exercise books for schools and organisations, in bulk.</p></div>
+  </article>
+  <article class="print-card">
+    <img src="images/printing/documents.jpg" alt="Printed and bound documents" loading="lazy">
+    <div class="print-card-body"><h3>Document Printing</h3><p>Reports, proposals, flyers and brochures, with binding and fast turnaround.</p></div>
+  </article>
+</div>
+
+<h3 style="margin-top:32px">How to order</h3>
+<ol class="steps">
+  <li><strong>Tell us what you need.</strong> Item, quantity, size and deadline.</li>
+  <li><strong>Get a quote and proof.</strong> We confirm the price and show a design preview.</li>
+  <li><strong>Approve and pay.</strong> Printing starts once you approve.</li>
+  <li><strong>Collect or get delivery.</strong> Pick up at our office or arrange delivery.</li>
+</ol>
+
+<div class="print-actions">
+  <a class="btn" href="tel:+2348138688252">Call to order</a>
+  <a class="btn btn-gold" href="https://wa.me/2348138688252">WhatsApp us</a>
+</div>
+</div></section>
+
+<section class="cta"><div class="container">
+<h2>Need one of these services?</h2>
+<p>Call or message us to book or ask a question.</p>
+<a class="btn" href="contact.html">Contact us</a>
+</div></section>
+
 </main>
 <div id="site-footer"></div>
 <script src="js/navigation.js"></script>
