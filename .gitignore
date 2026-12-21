@@ -1,0 +1,15 @@
+# Working files that are not part of the website
+assets/
+docs/assets/
+docs/mbiz-poster-assets.zip
+docs/Professional Document Printing Services.png
+images/IMG_*.jpg
+images/worldguiness*
+
+# Printing folder: only the five banners are used on the site
+images/printing/*
+!images/printing/calendars.jpg
+!images/printing/document-printing.jpg
+!images/printing/exercise-books.jpg
+!images/printing/id-cards.jpg
+!images/printing/receipts.jpg
