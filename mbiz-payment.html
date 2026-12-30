@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MBIZ Payments | Modular Business Department</title>
+<meta name="description" content="MBIZ payment portal for approved business support, services and project contributions.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/mbiz.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+<section class="page-hero">
+<div class="container">
+<h1>MBIZ Payment Portal</h1>
+
+<p>Payments for approved Modular Business Department transactions.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+    <a class="btn" href="mbiz-payment.html">Make a Payment</a>
+<div class="card" style="max-width:600px;margin:auto">
+
+<div style="background:#FFF4CC;border:1px solid #B8962E;padding:14px;border-radius:6px;margin-bottom:20px">
+<strong>DEMO MODE</strong>
+<p>No real payment will be collected. This page is for demonstration and testing only.</p>
+</div>
+
+<form id="mbiz-pay-form" novalidate>
+
+<label>Customer or business name
+<input id="mbiz-name" type="text" required>
+</label>
+
+<label>Email address
+<input id="mbiz-email" type="email" required>
+</label>
+
+<label>Phone number
+<input id="mbiz-phone" type="tel" required>
+</label>
+
+<label>Payment category
+<select id="mbiz-purpose" required>
+<option value="">Select payment category</option>
+<option>Equipment support</option>
+<option>Business facilitation fee</option>
+<option>Business services</option>
+<option>Approved business support contribution</option>
+<option>Institutional or project contribution</option>
+<option>Other approved MBIZ transaction</option>
+</select>
+</label>
+
+<label>Payment description
+<textarea id="mbiz-description" rows="3" placeholder="Enter invoice number or payment details"></textarea>
+</label>
+
+<label>Amount (NGN)
+<input id="mbiz-amount" type="number" min="100" required>
+</label>
+
+<button class="btn" type="submit">Continue to demo payment</button>
+
+<p id="mbiz-pay-status" class="form-status" role="status"></p>
+
+</form>
+</div>
+
+<p style="text-align:center;margin-top:20px">
+Payments are subject to MBIZ approval and applicable terms.
+</p>
+
+</div>
+</section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/mbiz-navigation.js"></script>
+<script src="js/mbiz-payment.js"></script>
+
+</body>
+</html>
