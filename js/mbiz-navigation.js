@@ -20,6 +20,7 @@
     '<div class="tagline-bar">One Team. Many Experts. Shared Success.</div>' +
     '<div class="container">' +
     '<a class="brand mbiz-brand" href="modular-business.html">' +
+    '<img class="mbiz-logo" src="images/mbiz-logo.png" alt="MBIZ logo">' +
     '<div><strong>MODULAR BUSINESS</strong><span>MBIZ | Business Support & Development</span></div>' +
     '</a>' +
     '<button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>' +
