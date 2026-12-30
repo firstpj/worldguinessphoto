@@ -1,0 +1,29 @@
+
+.mbiz-header {
+  border-bottom: 3px solid var(--gold);
+}
+
+.mbiz-brand {
+  text-decoration: none;
+  color: var(--g900);
+}
+
+.mbiz-brand strong {
+  font-size: 21px;
+  letter-spacing: 1px;
+}
+
+.mbiz-brand span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.mbiz-header .container {
+  position: relative;
+}
+
+.mbiz-footer {
+  border-top: 3px solid var(--gold);
+}
