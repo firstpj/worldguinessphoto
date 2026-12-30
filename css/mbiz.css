@@ -27,3 +27,23 @@
 .mbiz-footer {
   border-top: 3px solid var(--gold);
 }
+
+.mbiz-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mbiz-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .mbiz-logo {
+    width: 55px;
+    height: 55px;
+  }
+}
